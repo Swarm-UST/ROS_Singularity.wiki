@@ -21,7 +21,7 @@ Congratulation! You are getting into the world of bash. But you still have a lon
     - branch
 - cat
 ## 2. Install Singularity
-Please look through the tips first below and then follow the [official guide](https://sylabs.io/guides/3.6/user-guide/quick_start.html) to install Singularity container.
+Please look through the tips below first and then follow the [official guide](https://sylabs.io/guides/3.6/user-guide/quick_start.html) to install Singularity container.
 
 > Tips: 
 > 1. Don't be scared. The only thing you have to do is to copy and paste the code inside each green code block to your terminal and press `Enter`. 
